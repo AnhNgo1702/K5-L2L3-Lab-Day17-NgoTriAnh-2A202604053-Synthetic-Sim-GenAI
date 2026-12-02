@@ -1,0 +1,442 @@
+<?xml version="1.0" encoding="utf-8"?>
+<annotations>
+  <version>1.1</version>
+  <meta>
+    <job>
+      <id>4784416</id>
+      <size>25</size>
+      <mode>annotation</mode>
+      <overlap>0</overlap>
+      <bugtracker></bugtracker>
+      <created>2026-12-01 10:39:52.682513+00:00</created>
+      <updated>2026-12-02 07:10:58.636132+00:00</updated>
+      <subset>default</subset>
+      <start_frame>0</start_frame>
+      <stop_frame>24</stop_frame>
+      <frame_filter></frame_filter>
+      <segments>
+        <segment>
+          <id>4779816</id>
+          <start>0</start>
+          <stop>24</stop>
+          <url>https://app.cvat.ai/api/jobs/4784416/dataset/export/api/jobs/4784416</url>
+        </segment>
+      </segments>
+      <owner>
+        <username>AnhNgo1702</username>
+        <email></email>
+      </owner>
+      <assignee></assignee>
+      <labels>
+        <label>
+          <name>person</name>
+          <color>#fa7dbb</color>
+          <type>rectangle</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>car</name>
+          <color>#33ddff</color>
+          <type>rectangle</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>bus</name>
+          <color>#3df53d</color>
+          <type>rectangle</type>
+          <attributes>
+          </attributes>
+        </label>
+      </labels>
+    </job>
+    <dumped>2026-12-02 07:21:46.293991+00:00</dumped>
+  </meta>
+  <image id="0" name="g1_00.png" width="768" height="432">
+    <box label="person" source="auto" occluded="0" xtl="246.00" ytl="198.00" xbr="322.00" ybr="324.00" z_order="0">
+    </box>
+    <box label="car" source="auto" occluded="0" xtl="311.00" ytl="158.00" xbr="359.00" ybr="187.00" z_order="0">
+    </box>
+    <box label="car" source="auto" occluded="0" xtl="497.00" ytl="153.00" xbr="526.00" ybr="196.00" z_order="0">
+    </box>
+    <box label="person" source="auto" occluded="0" xtl="214.00" ytl="135.00" xbr="256.00" ybr="255.00" z_order="0">
+    </box>
+    <box label="car" source="auto" occluded="0" xtl="521.00" ytl="142.00" xbr="638.00" ybr="224.00" z_order="0">
+    </box>
+  </image>
+  <image id="1" name="g1_01.png" width="768" height="432">
+    <box label="person" source="auto" occluded="0" xtl="548.00" ytl="213.00" xbr="575.00" ybr="288.00" z_order="0">
+    </box>
+    <box label="person" source="auto" occluded="0" xtl="5.00" ytl="219.00" xbr="87.00" ybr="401.00" z_order="0">
+    </box>
+    <box label="car" source="auto" occluded="0" xtl="234.00" ytl="172.00" xbr="561.00" ybr="368.00" z_order="0">
+    </box>
+    <box label="car" source="auto" occluded="0" xtl="570.00" ytl="199.00" xbr="634.00" ybr="255.00" z_order="0">
+    </box>
+  </image>
+  <image id="2" name="g1_02.png" width="768" height="432">
+    <box label="car" source="auto" occluded="0" xtl="380.00" ytl="181.00" xbr="533.00" ybr="262.00" z_order="0">
+    </box>
+    <box label="person" source="auto" occluded="0" xtl="503.00" ytl="185.00" xbr="571.00" ybr="388.00" z_order="0">
+    </box>
+    <box label="car" source="auto" occluded="0" xtl="551.00" ytl="187.00" xbr="614.00" ybr="234.00" z_order="0">
+    </box>
+    <box label="car" source="auto" occluded="0" xtl="1.00" ytl="130.00" xbr="246.00" ybr="354.00" z_order="0">
+    </box>
+    <box label="car" source="auto" occluded="0" xtl="635.00" ytl="197.00" xbr="661.00" ybr="215.00" z_order="0">
+    </box>
+  </image>
+  <image id="3" name="g1_03.png" width="768" height="432">
+    <box label="car" source="auto" occluded="0" xtl="347.00" ytl="92.00" xbr="695.00" ybr="358.00" z_order="0">
+    </box>
+    <box label="person" source="auto" occluded="0" xtl="208.00" ytl="202.00" xbr="246.00" ybr="303.00" z_order="0">
+    </box>
+  </image>
+  <image id="4" name="g1_04.png" width="768" height="432">
+    <box label="person" source="auto" occluded="0" xtl="162.00" ytl="142.00" xbr="197.00" ybr="242.00" z_order="0">
+    </box>
+    <box label="bus" source="auto" occluded="0" xtl="294.00" ytl="62.00" xbr="762.00" ybr="340.00" z_order="0">
+    </box>
+    <box label="person" source="auto" occluded="0" xtl="1.00" ytl="195.00" xbr="54.00" ybr="261.00" z_order="0">
+    </box>
+    <box label="person" source="auto" occluded="0" xtl="610.00" ytl="107.00" xbr="653.00" ybr="160.00" z_order="0">
+    </box>
+  </image>
+  <image id="5" name="g2_00.png" width="768" height="432">
+    <box label="car" source="auto" occluded="0" xtl="0.00" ytl="185.00" xbr="214.00" ybr="312.00" z_order="0">
+    </box>
+    <box label="person" source="auto" occluded="0" xtl="683.00" ytl="104.00" xbr="768.00" ybr="369.00" z_order="0">
+    </box>
+    <box label="car" source="auto" occluded="0" xtl="184.00" ytl="178.00" xbr="331.00" ybr="249.00" z_order="0">
+    </box>
+    <box label="car" source="auto" occluded="0" xtl="522.00" ytl="179.00" xbr="573.00" ybr="225.00" z_order="0">
+    </box>
+    <box label="car" source="auto" occluded="0" xtl="324.00" ytl="173.00" xbr="419.00" ybr="237.00" z_order="0">
+    </box>
+    <box label="car" source="auto" occluded="0" xtl="0.00" ytl="185.00" xbr="214.00" ybr="312.00" z_order="0">
+    </box>
+    <box label="person" source="auto" occluded="0" xtl="683.00" ytl="104.00" xbr="768.00" ybr="369.00" z_order="0">
+    </box>
+    <box label="car" source="auto" occluded="0" xtl="184.00" ytl="178.00" xbr="331.00" ybr="249.00" z_order="0">
+    </box>
+    <box label="car" source="auto" occluded="0" xtl="522.00" ytl="179.00" xbr="573.00" ybr="225.00" z_order="0">
+    </box>
+    <box label="car" source="auto" occluded="0" xtl="324.00" ytl="173.00" xbr="419.00" ybr="237.00" z_order="0">
+    </box>
+  </image>
+  <image id="6" name="g2_01.png" width="768" height="432">
+    <box label="person" source="auto" occluded="0" xtl="0.00" ytl="207.00" xbr="11.00" ybr="250.00" z_order="0">
+    </box>
+  </image>
+  <image id="7" name="g2_02.png" width="768" height="432">
+    <box label="person" source="auto" occluded="0" xtl="555.00" ytl="166.00" xbr="579.00" ybr="257.00" z_order="0">
+    </box>
+    <box label="person" source="auto" occluded="0" xtl="345.00" ytl="158.00" xbr="386.00" ybr="255.00" z_order="0">
+    </box>
+    <box label="person" source="auto" occluded="0" xtl="524.00" ytl="159.00" xbr="561.00" ybr="252.00" z_order="0">
+    </box>
+    <box label="person" source="auto" occluded="0" xtl="59.00" ytl="178.00" xbr="89.00" ybr="249.00" z_order="0">
+    </box>
+    <box label="person" source="auto" occluded="0" xtl="385.00" ytl="169.00" xbr="416.00" ybr="241.00" z_order="0">
+    </box>
+    <box label="person" source="auto" occluded="0" xtl="0.00" ytl="181.00" xbr="18.00" ybr="245.00" z_order="0">
+    </box>
+    <box label="car" source="auto" occluded="0" xtl="670.00" ytl="141.00" xbr="768.00" ybr="248.00" z_order="0">
+    </box>
+    <box label="person" source="auto" occluded="0" xtl="25.00" ytl="171.00" xbr="54.00" ybr="241.00" z_order="0">
+    </box>
+    <box label="person" source="auto" occluded="0" xtl="405.00" ytl="171.00" xbr="443.00" ybr="247.00" z_order="0">
+    </box>
+    <box label="person" source="auto" occluded="0" xtl="217.00" ytl="165.00" xbr="252.00" ybr="258.00" z_order="0">
+    </box>
+    <box label="person" source="auto" occluded="0" xtl="587.00" ytl="166.00" xbr="619.00" ybr="239.00" z_order="0">
+    </box>
+  </image>
+  <image id="8" name="g2_03.png" width="768" height="432">
+  </image>
+  <image id="9" name="g2_04.png" width="768" height="432">
+  </image>
+  <image id="10" name="g3_00.png" width="768" height="432">
+    <box label="person" source="auto" occluded="0" xtl="250.00" ytl="338.00" xbr="279.00" ybr="407.00" z_order="0">
+    </box>
+    <box label="person" source="auto" occluded="0" xtl="323.00" ytl="329.00" xbr="349.00" ybr="404.00" z_order="0">
+    </box>
+    <box label="person" source="auto" occluded="0" xtl="298.00" ytl="339.00" xbr="320.00" ybr="400.00" z_order="0">
+    </box>
+  </image>
+  <image id="11" name="g3_01.png" width="768" height="432">
+    <box label="person" source="auto" occluded="0" xtl="172.00" ytl="169.00" xbr="238.00" ybr="300.00" z_order="0">
+    </box>
+    <box label="person" source="auto" occluded="0" xtl="200.00" ytl="168.00" xbr="235.00" ybr="261.00" z_order="0">
+    </box>
+  </image>
+  <image id="12" name="g3_02.png" width="768" height="432">
+    <box label="person" source="auto" occluded="0" xtl="25.00" ytl="169.00" xbr="113.00" ybr="350.00" z_order="0">
+    </box>
+    <box label="car" source="auto" occluded="0" xtl="377.00" ytl="218.00" xbr="416.00" ybr="260.00" z_order="0">
+    </box>
+  </image>
+  <image id="13" name="g3_03.png" width="768" height="432">
+    <box label="person" source="auto" occluded="0" xtl="422.00" ytl="276.00" xbr="471.00" ybr="393.00" z_order="0">
+    </box>
+    <box label="person" source="auto" occluded="0" xtl="113.00" ytl="265.00" xbr="199.00" ybr="380.00" z_order="0">
+    </box>
+    <box label="person" source="auto" occluded="0" xtl="336.00" ytl="306.00" xbr="350.00" ybr="332.00" z_order="0">
+    </box>
+  </image>
+  <image id="14" name="g3_04.png" width="768" height="432">
+    <box label="person" source="auto" occluded="0" xtl="482.00" ytl="225.00" xbr="528.00" ybr="354.00" z_order="0">
+    </box>
+    <box label="person" source="auto" occluded="0" xtl="676.00" ytl="212.00" xbr="745.00" ybr="380.00" z_order="0">
+    </box>
+    <box label="person" source="auto" occluded="0" xtl="533.00" ytl="242.00" xbr="566.00" ybr="333.00" z_order="0">
+    </box>
+    <box label="person" source="auto" occluded="0" xtl="71.00" ytl="245.00" xbr="111.00" ybr="301.00" z_order="0">
+    </box>
+  </image>
+  <image id="15" name="g4_00.png" width="768" height="432">
+    <box label="bus" source="auto" occluded="0" xtl="32.00" ytl="141.00" xbr="206.00" ybr="294.00" z_order="0">
+    </box>
+  </image>
+  <image id="16" name="g4_01.png" width="768" height="432">
+  </image>
+  <image id="17" name="g4_02.png" width="768" height="432">
+    <box label="car" source="auto" occluded="0" xtl="476.00" ytl="225.00" xbr="551.00" ybr="282.00" z_order="0">
+    </box>
+    <box label="car" source="auto" occluded="0" xtl="81.00" ytl="225.00" xbr="344.00" ybr="397.00" z_order="0">
+    </box>
+  </image>
+  <image id="18" name="g4_03.png" width="768" height="432">
+    <box label="person" source="auto" occluded="0" xtl="87.00" ytl="182.00" xbr="156.00" ybr="258.00" z_order="0">
+    </box>
+  </image>
+  <image id="19" name="g4_04.png" width="768" height="432">
+  </image>
+  <image id="20" name="g5_00.png" width="768" height="432">
+    <box label="car" source="auto" occluded="0" xtl="1.00" ytl="341.00" xbr="204.00" ybr="430.00" z_order="0">
+    </box>
+    <box label="car" source="auto" occluded="0" xtl="672.00" ytl="270.00" xbr="768.00" ybr="379.00" z_order="0">
+    </box>
+    <box label="car" source="auto" occluded="0" xtl="207.00" ytl="214.00" xbr="289.00" ybr="280.00" z_order="0">
+    </box>
+    <box label="car" source="auto" occluded="0" xtl="545.00" ytl="325.00" xbr="681.00" ybr="432.00" z_order="0">
+    </box>
+    <box label="car" source="auto" occluded="0" xtl="625.00" ytl="234.00" xbr="684.00" ybr="297.00" z_order="0">
+    </box>
+    <box label="car" source="auto" occluded="0" xtl="120.00" ytl="256.00" xbr="214.00" ybr="336.00" z_order="0">
+    </box>
+    <box label="car" source="auto" occluded="0" xtl="26.00" ytl="241.00" xbr="138.00" ybr="335.00" z_order="0">
+    </box>
+    <box label="car" source="auto" occluded="0" xtl="629.00" ytl="188.00" xbr="680.00" ybr="231.00" z_order="0">
+    </box>
+    <box label="car" source="auto" occluded="0" xtl="527.00" ytl="233.00" xbr="586.00" ybr="294.00" z_order="0">
+    </box>
+    <box label="car" source="auto" occluded="0" xtl="744.00" ytl="332.00" xbr="768.00" ybr="424.00" z_order="0">
+    </box>
+    <box label="car" source="auto" occluded="0" xtl="195.00" ytl="274.00" xbr="345.00" ybr="394.00" z_order="0">
+    </box>
+    <box label="car" source="auto" occluded="0" xtl="715.00" ytl="249.00" xbr="768.00" ybr="299.00" z_order="0">
+    </box>
+    <box label="car" source="auto" occluded="0" xtl="673.00" ytl="189.00" xbr="752.00" ybr="244.00" z_order="0">
+    </box>
+    <box label="car" source="auto" occluded="0" xtl="599.00" ytl="215.00" xbr="642.00" ybr="262.00" z_order="0">
+    </box>
+    <box label="person" source="auto" occluded="0" xtl="531.00" ytl="260.00" xbr="572.00" ybr="335.00" z_order="0">
+    </box>
+    <box label="person" source="auto" occluded="0" xtl="694.00" ytl="222.00" xbr="716.00" ybr="269.00" z_order="0">
+    </box>
+    <box label="car" source="auto" occluded="0" xtl="351.00" ytl="208.00" xbr="398.00" ybr="259.00" z_order="0">
+    </box>
+    <box label="car" source="auto" occluded="0" xtl="310.00" ytl="229.00" xbr="377.00" ybr="287.00" z_order="0">
+    </box>
+  </image>
+  <image id="21" name="g5_01.png" width="768" height="432">
+    <box label="car" source="auto" occluded="0" xtl="113.00" ytl="274.00" xbr="220.00" ybr="348.00" z_order="0">
+    </box>
+    <box label="car" source="auto" occluded="0" xtl="0.00" ytl="338.00" xbr="57.00" ybr="428.00" z_order="0">
+    </box>
+    <box label="car" source="auto" occluded="0" xtl="339.00" ytl="290.00" xbr="452.00" ybr="383.00" z_order="0">
+    </box>
+    <box label="person" source="auto" occluded="0" xtl="225.00" ytl="296.00" xbr="266.00" ybr="356.00" z_order="0">
+    </box>
+    <box label="car" source="auto" occluded="0" xtl="715.00" ytl="307.00" xbr="768.00" ybr="382.00" z_order="0">
+    </box>
+    <box label="car" source="auto" occluded="0" xtl="284.00" ytl="379.00" xbr="383.00" ybr="431.00" z_order="0">
+    </box>
+    <box label="car" source="auto" occluded="0" xtl="531.00" ytl="406.00" xbr="630.00" ybr="431.00" z_order="0">
+    </box>
+    <box label="car" source="auto" occluded="0" xtl="70.00" ytl="278.00" xbr="129.00" ybr="344.00" z_order="0">
+    </box>
+  </image>
+  <image id="22" name="g5_02.png" width="768" height="432">
+    <box label="car" source="auto" occluded="0" xtl="269.00" ytl="253.00" xbr="345.00" ybr="319.00" z_order="0">
+    </box>
+    <box label="car" source="auto" occluded="0" xtl="215.00" ytl="300.00" xbr="294.00" ybr="384.00" z_order="0">
+    </box>
+    <box label="car" source="auto" occluded="0" xtl="302.00" ytl="290.00" xbr="410.00" ybr="385.00" z_order="0">
+    </box>
+    <box label="car" source="auto" occluded="0" xtl="347.00" ytl="367.00" xbr="463.00" ybr="430.00" z_order="0">
+    </box>
+    <box label="car" source="auto" occluded="0" xtl="517.00" ytl="232.00" xbr="573.00" ybr="293.00" z_order="0">
+    </box>
+    <box label="car" source="auto" occluded="0" xtl="449.00" ytl="304.00" xbr="545.00" ybr="427.00" z_order="0">
+    </box>
+    <box label="person" source="auto" occluded="0" xtl="0.00" ytl="278.00" xbr="34.00" ybr="341.00" z_order="0">
+    </box>
+    <box label="car" source="auto" occluded="0" xtl="484.00" ytl="282.00" xbr="552.00" ybr="359.00" z_order="0">
+    </box>
+    <box label="car" source="auto" occluded="0" xtl="389.00" ytl="239.00" xbr="446.00" ybr="292.00" z_order="0">
+    </box>
+  </image>
+  <image id="23" name="g5_03.png" width="768" height="432">
+    <box label="car" source="auto" occluded="0" xtl="608.00" ytl="264.00" xbr="710.00" ybr="339.00" z_order="0">
+    </box>
+    <box label="car" source="auto" occluded="0" xtl="465.00" ytl="306.00" xbr="565.00" ybr="415.00" z_order="0">
+    </box>
+    <box label="car" source="auto" occluded="0" xtl="242.00" ytl="230.00" xbr="329.00" ybr="303.00" z_order="0">
+    </box>
+    <box label="car" source="auto" occluded="0" xtl="422.00" ytl="230.00" xbr="500.00" ybr="304.00" z_order="0">
+    </box>
+    <box label="car" source="auto" occluded="0" xtl="557.00" ytl="303.00" xbr="655.00" ybr="377.00" z_order="0">
+    </box>
+    <box label="car" source="auto" occluded="0" xtl="250.00" ytl="326.00" xbr="331.00" ybr="383.00" z_order="0">
+    </box>
+    <box label="car" source="auto" occluded="0" xtl="359.00" ytl="292.00" xbr="471.00" ybr="427.00" z_order="0">
+    </box>
+    <box label="car" source="auto" occluded="0" xtl="353.00" ytl="241.00" xbr="433.00" ybr="294.00" z_order="0">
+    </box>
+    <box label="car" source="manual" occluded="0" xtl="338.24" ytl="208.60" xbr="407.00" ybr="269.71" z_order="0">
+    </box>
+    <box label="car" source="manual" occluded="0" xtl="257.05" ytl="206.48" xbr="305.90" ybr="245.20" z_order="0">
+    </box>
+    <box label="car" source="manual" occluded="0" xtl="204.60" ytl="192.10" xbr="250.10" ybr="239.70" z_order="0">
+    </box>
+    <box label="car" source="manual" occluded="0" xtl="405.70" ytl="202.49" xbr="450.80" ybr="252.60" z_order="0">
+    </box>
+    <box label="car" source="manual" occluded="0" xtl="550.10" ytl="223.36" xbr="613.20" ybr="269.30" z_order="0">
+    </box>
+    <box label="car" source="manual" occluded="0" xtl="598.75" ytl="240.41" xbr="658.60" ybr="284.10" z_order="0">
+    </box>
+    <box label="car" source="manual" occluded="0" xtl="487.91" ytl="138.66" xbr="543.20" ybr="189.00" z_order="0">
+    </box>
+    <box label="car" source="manual" occluded="0" xtl="319.57" ytl="383.71" xbr="445.80" ybr="432.00" z_order="0">
+    </box>
+    <box label="car" source="manual" occluded="0" xtl="544.64" ytl="370.58" xbr="693.40" ybr="431.70" z_order="0">
+    </box>
+    <box label="person" source="manual" occluded="0" xtl="166.44" ytl="224.75" xbr="206.44" ybr="274.70" z_order="0">
+    </box>
+    <box label="car" source="manual" occluded="0" xtl="521.60" ytl="265.43" xbr="607.30" ybr="326.54" z_order="0">
+    </box>
+    <box label="car" source="manual" occluded="0" xtl="490.30" ytl="236.25" xbr="563.30" ybr="299.90" z_order="0">
+    </box>
+  </image>
+  <image id="24" name="g5_04.png" width="768" height="432">
+    <box label="person" source="auto" occluded="0" xtl="343.00" ytl="305.00" xbr="424.00" ybr="426.00" z_order="0">
+    </box>
+    <box label="person" source="auto" occluded="0" xtl="639.00" ytl="268.00" xbr="715.00" ybr="344.00" z_order="0">
+    </box>
+    <box label="person" source="auto" occluded="0" xtl="425.00" ytl="252.00" xbr="486.00" ybr="378.00" z_order="0">
+    </box>
+    <box label="car" source="auto" occluded="0" xtl="0.00" ytl="185.00" xbr="89.00" ybr="263.00" z_order="0">
+    </box>
+    <box label="car" source="auto" occluded="0" xtl="66.00" ytl="334.00" xbr="158.00" ybr="430.00" z_order="0">
+    </box>
+    <box label="person" source="auto" occluded="0" xtl="501.00" ytl="235.00" xbr="549.00" ybr="313.00" z_order="0">
+    </box>
+    <box label="car" source="auto" occluded="0" xtl="67.00" ytl="175.00" xbr="160.00" ybr="236.00" z_order="0">
+    </box>
+    <box label="person" source="auto" occluded="0" xtl="450.00" ytl="216.00" xbr="486.00" ybr="265.00" z_order="0">
+    </box>
+    <box label="person" source="auto" occluded="0" xtl="572.00" ytl="277.00" xbr="639.00" ybr="397.00" z_order="0">
+    </box>
+    <box label="car" source="auto" occluded="0" xtl="239.00" ytl="247.00" xbr="336.00" ybr="369.00" z_order="0">
+    </box>
+    <box label="car" source="auto" occluded="0" xtl="651.00" ytl="377.00" xbr="751.00" ybr="431.00" z_order="0">
+    </box>
+    <box label="car" source="auto" occluded="0" xtl="153.00" ytl="314.00" xbr="305.00" ybr="432.00" z_order="0">
+    </box>
+    <box label="car" source="auto" occluded="0" xtl="0.00" ytl="301.00" xbr="76.00" ybr="418.00" z_order="0">
+    </box>
+    <box label="person" source="auto" occluded="0" xtl="501.00" ytl="277.00" xbr="587.00" ybr="396.00" z_order="0">
+    </box>
+    <box label="car" source="auto" occluded="0" xtl="136.00" ytl="237.00" xbr="233.00" ybr="328.00" z_order="0">
+    </box>
+    <box label="car" source="auto" occluded="0" xtl="619.00" ytl="242.00" xbr="691.00" ybr="315.00" z_order="0">
+    </box>
+    <box label="car" source="auto" occluded="0" xtl="339.00" ytl="208.00" xbr="411.00" ybr="280.00" z_order="0">
+    </box>
+    <box label="car" source="auto" occluded="0" xtl="710.00" ytl="312.00" xbr="768.00" ybr="427.00" z_order="0">
+    </box>
+    <box label="car" source="auto" occluded="0" xtl="12.00" ytl="246.00" xbr="159.00" ybr="342.00" z_order="0">
+    </box>
+    <box label="car" source="auto" occluded="0" xtl="501.00" ytl="390.00" xbr="606.00" ybr="432.00" z_order="0">
+    </box>
+    <box label="person" source="auto" occluded="0" xtl="70.00" ytl="288.00" xbr="140.00" ybr="357.00" z_order="0">
+    </box>
+    <box label="car" source="auto" occluded="0" xtl="597.00" ytl="194.00" xbr="651.00" ybr="270.00" z_order="0">
+    </box>
+    <box label="person" source="auto" occluded="0" xtl="343.00" ytl="305.00" xbr="424.00" ybr="426.00" z_order="0">
+    </box>
+    <box label="person" source="auto" occluded="0" xtl="639.00" ytl="268.00" xbr="715.00" ybr="344.00" z_order="0">
+    </box>
+    <box label="person" source="auto" occluded="0" xtl="425.00" ytl="252.00" xbr="486.00" ybr="378.00" z_order="0">
+    </box>
+    <box label="car" source="auto" occluded="0" xtl="0.00" ytl="185.00" xbr="89.00" ybr="263.00" z_order="0">
+    </box>
+    <box label="car" source="auto" occluded="0" xtl="66.00" ytl="334.00" xbr="158.00" ybr="430.00" z_order="0">
+    </box>
+    <box label="person" source="auto" occluded="0" xtl="501.00" ytl="235.00" xbr="549.00" ybr="313.00" z_order="0">
+    </box>
+    <box label="car" source="auto" occluded="0" xtl="67.00" ytl="175.00" xbr="160.00" ybr="236.00" z_order="0">
+    </box>
+    <box label="person" source="auto" occluded="0" xtl="450.00" ytl="216.00" xbr="486.00" ybr="265.00" z_order="0">
+    </box>
+    <box label="person" source="auto" occluded="0" xtl="572.00" ytl="277.00" xbr="639.00" ybr="397.00" z_order="0">
+    </box>
+    <box label="person" source="manual" occluded="0" xtl="282.47" ytl="202.71" xbr="328.40" ybr="260.00" z_order="0">
+    </box>
+    <box label="person" source="manual" occluded="0" xtl="545.89" ytl="174.42" xbr="593.78" ybr="252.80" z_order="0">
+    </box>
+    <box label="person" source="manual" occluded="0" xtl="501.96" ytl="186.56" xbr="558.00" ybr="266.30" z_order="0">
+    </box>
+    <box label="car" source="manual" occluded="0" xtl="255.04" ytl="209.00" xbr="306.30" ybr="260.30" z_order="0">
+    </box>
+    <box label="person" source="semi-auto" occluded="0" xtl="70.00" ytl="288.00" xbr="153.60" ybr="426.00" z_order="0">
+    </box>
+    <box label="person" source="manual" occluded="0" xtl="403.06" ytl="189.83" xbr="443.06" ybr="262.70" z_order="0">
+    </box>
+    <box label="car" source="manual" occluded="0" xtl="147.60" ytl="199.38" xbr="216.97" ybr="242.40" z_order="0">
+    </box>
+    <box label="car" source="manual" occluded="0" xtl="215.70" ytl="140.13" xbr="274.84" ybr="175.80" z_order="0">
+    </box>
+    <box label="car" source="manual" occluded="0" xtl="455.40" ytl="171.78" xbr="495.40" ybr="232.90" z_order="0">
+    </box>
+    <box label="car" source="manual" occluded="0" xtl="406.70" ytl="152.70" xbr="454.60" ybr="217.20" z_order="0">
+    </box>
+    <box label="car" source="auto" occluded="0" xtl="239.00" ytl="247.00" xbr="336.00" ybr="369.00" z_order="0">
+    </box>
+    <box label="car" source="auto" occluded="0" xtl="651.00" ytl="377.00" xbr="751.00" ybr="431.00" z_order="0">
+    </box>
+    <box label="car" source="auto" occluded="0" xtl="153.00" ytl="314.00" xbr="305.00" ybr="432.00" z_order="0">
+    </box>
+    <box label="car" source="auto" occluded="0" xtl="0.00" ytl="301.00" xbr="76.00" ybr="418.00" z_order="0">
+    </box>
+    <box label="person" source="auto" occluded="0" xtl="501.00" ytl="277.00" xbr="587.00" ybr="396.00" z_order="0">
+    </box>
+    <box label="car" source="auto" occluded="0" xtl="136.00" ytl="237.00" xbr="233.00" ybr="328.00" z_order="0">
+    </box>
+    <box label="car" source="auto" occluded="0" xtl="619.00" ytl="242.00" xbr="691.00" ybr="315.00" z_order="0">
+    </box>
+    <box label="car" source="auto" occluded="0" xtl="339.00" ytl="208.00" xbr="411.00" ybr="280.00" z_order="0">
+    </box>
+    <box label="car" source="auto" occluded="0" xtl="710.00" ytl="312.00" xbr="768.00" ybr="427.00" z_order="0">
+    </box>
+    <box label="car" source="auto" occluded="0" xtl="12.00" ytl="246.00" xbr="159.00" ybr="342.00" z_order="0">
+    </box>
+    <box label="car" source="auto" occluded="0" xtl="501.00" ytl="390.00" xbr="606.00" ybr="432.00" z_order="0">
+    </box>
+    <box label="car" source="auto" occluded="0" xtl="597.00" ytl="194.00" xbr="651.00" ybr="270.00" z_order="0">
+    </box>
+  </image>
+</annotations>

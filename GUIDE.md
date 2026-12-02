@@ -35,8 +35,8 @@ Mở `report/carla_review.md` trong VS Code (Preview để thấy ảnh). Mỗi 
 
 Nên viết cụ thể theo từng ảnh, không chép một câu cho cả lô.
 
-| Chưa đạt | Đạt |
-|---|---|
+| Chưa đạt                   | Đạt                                                                                                                                                           |
+| ----------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | "Ảnh tối, cần sáng hơn." | "Cột cầu che gần hết người đi bộ, chỉ còn thấy đầu. Nên giữ ảnh này làm ca che khuất nhưng thêm vài frame người đã ló ra một nửa." |
 
 Gợi ý cần xem: xe buýt có đặt hợp lý không, người đi bộ có đa dạng không, mưa và mặt đường, mật độ giao thông, nền cảnh lặp lại.
@@ -84,11 +84,11 @@ python scripts/label_ai.py
 
 Mở `out/label_ai.html` bằng trình duyệt.
 
-| Lớp | Gồm |
-|---|---|
+| Lớp       | Gồm                                             |
+| ---------- | ------------------------------------------------ |
 | `person` | Người đi bộ, người đang lái xe hai bánh |
-| `car` | Ô tô con, xe tải, xe van |
-| `bus` | Xe buýt, xe khách |
+| `car`    | Ô tô con, xe tải, xe van                      |
+| `bus`    | Xe buýt, xe khách                              |
 
 - Không gán xe máy, xe đạp.
 - Box sát **phần nhìn thấy**; mỗi vật một box.
